@@ -1,10 +1,59 @@
-<h1 align="center">Greetings! 👋, I'm Nishant</h1>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/nishant-rathore26/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nishant-rathore26/" height="30" width="40" /></a>
+<h1 align="center">Hi, I'm Nishant 👋</h1>
+<p align="center">
+  <b>Full-Stack Software Engineer</b> · React, TypeScript, Python (Django), Java (Spring Boot) · Delhi, India
+</p>
+<p align="center">
+  <a href="https://majestic-haupia-c400e9.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2457d6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/nishant-rathore26/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"><a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a><a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-<br></br>
+### About me
+I build full-stack products: secure REST APIs, clean dashboards, and the infrastructure that ships them.
+
+### Featured projects
+| Project | What it does | Stack | Code |
+|---|---|---|---|
+| **GitCon** | GitHub repository security scanner. Commit-level scanning with Google Gemini flags hard-coded secrets and vulnerable code by risk level. | Java 21 · Spring Boot · PostgreSQL · React · TypeScript | [API](https://github.com/RinzlerN26/Gitcon) · [Dashboard](https://github.com/RinzlerN26/Gitcon-UI) |
+| **PharmServ** | Pharmacy workflow platform with JWT auth, RBAC, OpenAPI docs and Bucket4j rate limiting. | Java 21 · Spring Boot · MySQL · Angular · Docker | [API](https://github.com/RinzlerN26/Pharmserv) · [UI](https://github.com/RinzlerN26/Pharmserv-UI) |
+| **HoBooker** | Property booking and management platform. | React · Express · MongoDB | [Frontend](https://github.com/RinzlerN26/HoBooker_FrontEnd) · [Backend](https://github.com/RinzlerN26/HoBooker_BackEnd) |
+
+<details>
+<summary><b>More things I've built</b></summary>
+<br/>
+
+**Mobile: Flutter**
+- [EventZio](https://github.com/RinzlerN26/EventZio): event management for NGOs
+- [JobZee](https://github.com/RinzlerN26/JobZee): part-time hiring app
+- [AyurCatal](https://github.com/RinzlerN26/AyurCatal): Ayurvedic medicine catalogue on Firebase
+- [Expense Planner](https://github.com/RinzlerN26/Expense_Planner): personal expense manager
+- [Survey](https://github.com/RinzlerN26/Survey): MCQ-based survey app
+- [Tool-Tip](https://github.com/RinzlerN26/Tool-Tip): custom tooltip widget for buttons
+
+**Mobile: Kotlin**
+- [Buzz Club](https://github.com/RinzlerN26/Buzz_Club): doubt-solving social app for college students
+- [UnConve](https://github.com/RinzlerN26/UnConve): unit converter and counter in Jetpack Compose
+
+**Web**
+- [News Aggregator](https://github.com/RinzlerN26/News_Aggregator): React news app on NewsAPI
+- [FoodStrap](https://github.com/RinzlerN26/FoodStrap) · [Trofi](https://github.com/RinzlerN26/Trofi-Food-Delivery-Agent) · [Trofiava](https://github.com/RinzlerN26/Trofiava): multi-restaurant food ordering in PHP and Java with MySQL
+- [Weather App](https://github.com/RinzlerN26/Weather_Project): weather conditions via OpenWeather API
+
+**Backend & other**
+- [Go CRUD](https://github.com/RinzlerN26/Go_CRUD): GoFr app with CRUD on a Dockerized MySQL database
+- [Cab Booking](https://github.com/RinzlerN26/Cab-Booking): cab booking system in C
+- [Chrombient](https://github.com/RinzlerN26/Chrombient): an ambient Chrome theme
+
+</details>
+
+### Tech stack
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,ts,js,py,cpp,php" />
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=spring,django,nestjs,symfony" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,angular,html,css" />
+
+**Data & Infra**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq,aws,docker,linux,git" />
