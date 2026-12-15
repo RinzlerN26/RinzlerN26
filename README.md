@@ -22,25 +22,20 @@ I build full-stack products: secure REST APIs, clean dashboards, and the infrast
 <br/>
 
 **Mobile: Flutter**
-- [EventZio](https://github.com/RinzlerN26/EventZio): event management for NGOs
-- [JobZee](https://github.com/RinzlerN26/JobZee): part-time hiring app
 - [AyurCatal](https://github.com/RinzlerN26/AyurCatal): Ayurvedic medicine catalogue on Firebase
 - [Expense Planner](https://github.com/RinzlerN26/Expense_Planner): personal expense manager
 - [Survey](https://github.com/RinzlerN26/Survey): MCQ-based survey app
 - [Tool-Tip](https://github.com/RinzlerN26/Tool-Tip): custom tooltip widget for buttons
 
 **Mobile: Kotlin**
-- [Buzz Club](https://github.com/RinzlerN26/Buzz_Club): doubt-solving social app for college students
 - [UnConve](https://github.com/RinzlerN26/UnConve): unit converter and counter in Jetpack Compose
 
 **Web**
-- [News Aggregator](https://github.com/RinzlerN26/News_Aggregator): React news app on NewsAPI
 - [FoodStrap](https://github.com/RinzlerN26/FoodStrap) · [Trofi](https://github.com/RinzlerN26/Trofi-Food-Delivery-Agent) · [Trofiava](https://github.com/RinzlerN26/Trofiava): multi-restaurant food ordering in PHP and Java with MySQL
 - [Weather App](https://github.com/RinzlerN26/Weather_Project): weather conditions via OpenWeather API
 
 **Backend & other**
 - [Go CRUD](https://github.com/RinzlerN26/Go_CRUD): GoFr app with CRUD on a Dockerized MySQL database
-- [Cab Booking](https://github.com/RinzlerN26/Cab-Booking): cab booking system in C
 - [Chrombient](https://github.com/RinzlerN26/Chrombient): an ambient Chrome theme
 
 </details>
