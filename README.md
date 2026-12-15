@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Nishant 👋</h1>
 <p align="center">
-  <b>Full-Stack Software Engineer</b> · React, TypeScript, Python (Django), Java (Spring Boot) · Delhi, India
+  <b>Software Engineer</b> · React, TypeScript, Python (Django), Java (Spring Boot) · Delhi, India
 </p>
 <p align="center">
   <a href="https://majestic-haupia-c400e9.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2457d6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
