@@ -8,7 +8,7 @@
 </p>
 
 ### About me
-I build full-stack products: secure REST APIs, clean dashboards, and the infrastructure that ships them.
+Software engineer building web applications end to end, from secure APIs and data models to responsive interfaces and deployment. I work mainly with **Java (Spring Boot), Python (Django), React and TypeScript**.
 
 ### Featured projects
 | Project | What it does | Stack | Code |
