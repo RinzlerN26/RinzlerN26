@@ -15,7 +15,6 @@ Software engineer building web applications end to end, from secure APIs and dat
 |---|---|---|---|
 | **GitCon** | GitHub repository security scanner. Commit-level scanning with Google Gemini flags hard-coded secrets and vulnerable code by risk level. | Java 21 · Spring Boot · PostgreSQL · React · TypeScript | [API](https://github.com/RinzlerN26/Gitcon) · [Dashboard](https://github.com/RinzlerN26/Gitcon-UI) |
 | **PharmServ** | Pharmacy workflow platform with JWT auth, RBAC, OpenAPI docs and Bucket4j rate limiting. | Java 21 · Spring Boot · MySQL · Angular · Docker | [API](https://github.com/RinzlerN26/Pharmserv) · [UI](https://github.com/RinzlerN26/Pharmserv-UI) |
-| **HoBooker** | Property booking and management platform. | React · Express · MongoDB | [Frontend](https://github.com/RinzlerN26/HoBooker_FrontEnd) · [Backend](https://github.com/RinzlerN26/HoBooker_BackEnd) |
 
 <details>
 <summary><b>More things I've built</b></summary>
